@@ -1,0 +1,63 @@
+# Unreal Engine 5
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / MSBuild
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+x64/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$DCS/
+
+# Logs
+*.log
+Saved/Logs/
+
+# Visual Studio Code
+.vscode/
+
+# Compiled source
+*.exe
+*.dll
+*.pdb
+*.lib
+*.a
+*.so
+*.dylib
+
+# C++ Build artifacts
+**/Generated/**
+
+# UE5 Content Browser
+Content/Paks/
+Content/Collections/
+
+# Plugins (если не custom)
+Plugins/**/*.uproject
+!Plugins/**/Source/
+
+# Mac
+.DS_Store
+
+# Backup files
+*.bak
+*.tmp
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Configs (локальные)
+Saved/Config/Windows/
+Saved/Config/ConsoleVariables.ini
+Saved/Config/GameUserSettings.ini
